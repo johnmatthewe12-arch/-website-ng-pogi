@@ -1,0 +1,16 @@
+header{
+ background-color: blue;
+ flex-direction:row;
+ display:flex;
+ border-width:10px;
+ justify-content:center;
+}
+ul{
+  display: flex;
+  flex-direction: row;
+ 
+}
+
+
+ 
+
